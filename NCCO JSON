@@ -1,0 +1,10 @@
+[
+    {
+        "action": "talk",
+        "text": "Welcome to the conference. Kindly wait while other participants join."
+    },
+    {
+        "action": "conversation",
+        "name": "Keerthana-conference-room"
+    }
+]
